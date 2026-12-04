@@ -1,6 +1,6 @@
 {
   "title": "IAPQB Reports: how organisations handle AI at work",
-  "description": "<p>Research reports by the International AI Practice Qualification Board (IAPQB). Each report sets out a problem, the documented cases behind it (court decisions, regulators' documents, standards, company statements and peer-reviewed studies) and what practitioners now do about it. Every source is opened and checked before publication. Report 01 is a data report on AI-related private qualifications in South Korea, with its data and aggregation script.</p><p>Web versions: https://iapqb.org/research/</p>",
+  "description": "<p>Research reports by the International AI Practice Qualification Board (IAPQB). Each report sets out a problem, the documented cases behind it (court decisions, regulators' documents, standards, company statements and peer-reviewed studies) and what practitioners now do about it. AI tools draft the text; a separate check compares every factual sentence with its cited source, and sentences that cannot be confirmed are cut. IAPQB decides what is published and is responsible for the text (method: https://iapqb.org/research/method.html). Report 01 is a data report on AI-related private qualifications in South Korea, with its data and aggregation script.</p><p>Web versions: https://iapqb.org/research/</p>",
   "upload_type": "publication",
   "publication_type": "report",
   "creators": [
