@@ -24,4 +24,4 @@ Open an issue in this repository or write to contact@iapqb.org. Corrections are 
 
 ## About IAPQB
 
-IAPQB (국제AI실무자격검정원) is a sole proprietorship in the Republic of Korea. It runs IAPQBCertifiedAppliedAI, a private qualification registered under the Framework Act on Qualifications of the Republic of Korea (registration No. 2026-008253). It is not a national qualification or a government-accredited private qualification. Teaching and testing are kept apart: IAPQB does not sell courses, textbooks or materials.
+IAPQB (국제AI실무자격검정원, International AI Practice Qualification Board) is based in the Republic of Korea. It runs IAPQBCertifiedAppliedAI, a private qualification registered under the Framework Act on Qualifications of the Republic of Korea (registration No. 2026-008253). It is not a national qualification or a government-accredited private qualification. Teaching and testing are kept apart: IAPQB does not sell courses, textbooks or materials.
