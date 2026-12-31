@@ -22,7 +22,7 @@ A systematic review of AI literacy instruments identified 16 scales, of which **
 
 **Declaration of interests.** IAPQB is preparing to enter this market as an examining body. It has held no examination and has no candidates. This report was written by an interested party and should be read as such. Every figure in the first strand is reproducible from the public source using the script published with it, which is why the script is published.
 
-**Data sharing.** Derived tables, the aggregation script and the full method are available at github.com/iapqb/iapqb.github.io/tree/main/data. The source file is downloadable without registration from the Korean public data portal. Corrections are accepted at contact@iapqb.org and will be published with their history.
+**Data sharing.** Derived tables, the aggregation script and the full method are available at github.com/iapqb/research/tree/main/data. The source file is downloadable without registration from the Korean public data portal. Corrections are accepted at contact@iapqb.org and will be published with their history.
 
 ---
 
