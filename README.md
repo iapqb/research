@@ -13,10 +13,11 @@ Research reports by the International AI Practice Qualification Board (IAPQB) on
 |---|---|
 | `reports/` | Reports in Markdown. Report 01 is a data report; Reports No. 2 onward are practice reports. |
 | `data/` | The data and the aggregation script behind Report 01. |
+| `CHANGELOG.md` | What each version added, with its date and DOI. |
 
-## Releases and DOIs
+## Versions and DOIs
 
-Each release of this repository is archived on Zenodo with a DOI. Cite the concept DOI for the series as a whole, or a version DOI for a specific release.
+Each version of this repository is archived on Zenodo with a DOI and listed in [CHANGELOG.md](CHANGELOG.md). Cite the concept DOI for the series as a whole, or a version DOI for a specific version.
 
 ## Corrections
 
